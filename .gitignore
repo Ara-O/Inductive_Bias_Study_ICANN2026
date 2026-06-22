@@ -1,0 +1,6 @@
+data/
+.venv/
+interp/*.npy
+model_pths/ecg_founder.pth
+model_pths/ecgfounder.pth
+interp/cav/*
